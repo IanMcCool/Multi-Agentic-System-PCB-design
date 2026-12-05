@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codeagents"
+version = "0.3.0"
+description = "Local multi-agent KiCad schematic designer (Streamlit UI) powered by Ollama, LangGraph and SKiDL"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=0.2",
+  "langchain-ollama>=0.2",
+  "ollama>=0.4",
+  "skidl>=2.3",
+  "typer>=0.12",
+  "rich>=13.7",
+  "streamlit>=1.40",
+  "numpy>=1.26",
+  "pypdf>=4.0",
+  "ddgs>=9.0",
+]
+
+[project.optional-dependencies]
+session = ["langgraph-checkpoint-sqlite>=1.0"]
+dev = ["pytest>=8.0", "pytest-mock>=3.14", "ruff>=0.6"]
+
+[project.scripts]
+codeagents = "codeagents.cli:run"
+codeagents-ui = "codeagents.ui.launch:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/codeagents"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+# Matches the E/F categories the verification gate itself checks generated
+# code against (see src/codeagents/verify/gate.py) — B008 is a false
+# positive here since typer.Option(...) as a default is the documented,
+# required way to declare a Typer option.
+select = ["E", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: needs the real KiCad and SKiDL installed (run with -m integration)"]
+addopts = "-m 'not integration'"

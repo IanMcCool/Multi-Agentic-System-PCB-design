@@ -1,0 +1,10 @@
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap_external>:940=>C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap>:241]
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap_external>:940=>C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap>:241]
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap_external>:940=>C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap>:241]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap_external>:940=>C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap>:241]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap_external>:940=>C:\Users\Ian\Documents\codeagents\<frozen importlib._bootstrap>:241]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.

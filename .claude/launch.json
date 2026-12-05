@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "codeagents-ui",
+      "runtimeExecutable": "C:\\Users\\Ian\\Documents\\codeagents\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "-m",
+        "streamlit",
+        "run",
+        "src/codeagents/ui/app.py",
+        "--server.port",
+        "8501",
+        "--server.headless",
+        "true",
+        "--server.address",
+        "localhost",
+        "--client.toolbarMode",
+        "minimal",
+        "--browser.gatherUsageStats",
+        "false"
+      ],
+      "port": 8501
+    }
+  ]
+}
